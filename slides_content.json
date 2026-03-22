@@ -1,0 +1,74 @@
+{
+  "post_slug": "meu-carrossel",
+  "cover_photo_path": "fotos/cover.jpg",
+  "slides": [
+    {
+      "n": 1, "tipo": "capa",
+      "headline_before": "O título principal do seu ",
+      "headline_accent": "carrossel",
+      "subtitulo": "Uma frase de apoio que explica o que o leitor vai aprender."
+    },
+    {
+      "n": 2, "tipo": "corpo",
+      "label": "Contexto", "label_cor": "teal",
+      "titulo_before": "O problema que seu ",
+      "titulo_accent": "público",
+      "titulo_after": " enfrenta",
+      "corpo": "Explique aqui o contexto em 2-3 frases curtas. Máximo 30 palavras.",
+      "cliffhanger": "Mas existe uma saída →"
+    },
+    {
+      "n": 3, "tipo": "cards",
+      "label": "Os dados", "label_cor": "teal",
+      "titulo": "Três fatos que mudam tudo",
+      "cards": [
+        {"num": "73%", "desc": "Primeira estatística impactante aqui"},
+        {"num": "2x", "desc": "Segunda estatística ou dado relevante"},
+        {"num": "R$0", "desc": "Terceiro dado que surpreende"}
+      ]
+    },
+    {
+      "n": 4, "tipo": "hero_num",
+      "label": "O número", "label_cor": "dourado",
+      "numero": "847",
+      "unidade": "%",
+      "titulo": "de resultado possível",
+      "corpo": "Uma frase curta que explica o que esse número significa."
+    },
+    {
+      "n": 5, "tipo": "corpo_claro",
+      "label": "A virada", "label_cor": "teal",
+      "titulo_before": "Como resolver isso em ",
+      "titulo_accent": "3 passos",
+      "card_num": "01",
+      "card_titulo": "Primeiro passo concreto",
+      "card_desc": "Descrição breve do que fazer"
+    },
+    {
+      "n": 6, "tipo": "checklist",
+      "label": "O sistema", "label_cor": "teal",
+      "titulo": "O que você precisa para começar",
+      "items": [
+        {"bold": "Python instalado", "desc": "versão 3.10 ou superior"},
+        {"bold": "Playwright", "desc": "para renderizar os slides"},
+        {"bold": "Claude Code", "desc": "para orquestrar o pipeline"},
+        {"bold": "Suas fontes", "desc": "coloque na pasta fonts/"},
+        {"bold": "Sua foto", "desc": "coloque na pasta fotos/"}
+      ]
+    },
+    {
+      "n": 7, "tipo": "citacao",
+      "citacao": "A frase que resume tudo que você ensinou nesse carrossel em uma linha.",
+      "autor": "Seu Nome"
+    },
+    {
+      "n": 8, "tipo": "cta",
+      "label": "Próximo passo", "label_cor": "teal",
+      "titulo_before": "Quer ",
+      "titulo_accent": "implementar",
+      "titulo_after": " isso?",
+      "corpo": "Descreva sua oferta ou próximo passo em uma frase.",
+      "handle": "@meuhandle"
+    }
+  ]
+}

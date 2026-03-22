@@ -1,0 +1,9 @@
+Coloque seus arquivos de fonte aqui:
+- EBGaramond-Variable.ttf (ou qualquer fonte TTF para headlines)
+- Inter-Variable.ttf (ou qualquer fonte TTF para corpo)
+
+Depois atualize os caminhos no config.json.
+
+Fontes gratuitas recomendadas:
+- EB Garamond: https://fonts.google.com/specimen/EB+Garamond
+- Inter: https://fonts.google.com/specimen/Inter

@@ -1,0 +1,12 @@
+{
+  "brand": {
+    "name": "Meu Perfil | @meuhandle",
+    "primary_color": "#B08D57",
+    "accent_color": "#267788"
+  },
+  "fonts": {
+    "headline": "fonts/EBGaramond-Variable.ttf",
+    "body": "fonts/Inter-Variable.ttf"
+  },
+  "cover_photo": "fotos/cover.jpg"
+}

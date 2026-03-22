@@ -1,0 +1,7 @@
+output/
+fotos/
+*.pyc
+__pycache__/
+.env
+*.png
+fonts/

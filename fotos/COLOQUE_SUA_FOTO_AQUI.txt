@@ -1,0 +1,5 @@
+Coloque sua foto de capa aqui.
+Formatos suportados: JPG, PNG
+Resolução recomendada: mínimo 1080x1350px
+
+Atualize o caminho no config.json ou no slides_content.json (campo cover_photo_path).
